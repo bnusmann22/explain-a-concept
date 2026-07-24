@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background-color: #16302B;
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(232, 163, 61, 0.05), transparent 40%),
+    radial-gradient(circle at 85% 90%, rgba(232, 163, 61, 0.04), transparent 40%);
+  min-height: 100vh;
+}
+
+textarea::placeholder {
+  color: #9c9585;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
